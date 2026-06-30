@@ -1,0 +1,23 @@
+# Compressed archives
+*.zip
+*.rar
+*.7z
+
+# Compiled executables
+*.exe
+*.out
+*.o
+*.obj
+
+# macOS junk
+__MACOSX/
+.DS_Store
+._*
+
+# Node
+node_modules/
+
+# IDE files
+.vs/
+.vscode/
+.idea/

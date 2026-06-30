@@ -1,0 +1,7 @@
+id,region_id,year,primary_industry_investment_growth_rate,secondary_industry_investment_growth_rate,tertiary_industry_investment_growth_rate
+1,1,2023,166.2,24.9,30.4
+2,2,2023,11.4,23.1,15.8
+3,3,2023,-29.7,39.6,15.0 
+4,4,2023,17.8,33.1,18.1
+5,5,2023,-25.8,50.2,6.6
+6,6,2023,354.3,61.1,25.4
